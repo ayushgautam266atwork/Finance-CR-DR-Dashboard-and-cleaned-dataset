@@ -1,2 +1,2 @@
 # Finance-CR-DR-Dashboard-and-cleaned-dataset
-Finance CR/DR Dashboard and cleaned dataset
+Transformed a 14,000-row financial dataset into an interactive CR/DR dashboard by prioritizing manual data integrity and rigorous cleaning before vibe-coding the final interface with Claude. This project focused on surfacing meaningful credit and debit patterns and translating high-volume transaction logs into actionable insights, effectively bridging the gap between raw, messy data and professional-grade visual intelligence.
